@@ -471,7 +471,7 @@ Amazing-OSINT listesi kısmen [i-inteligence's](http://www.i-intelligence.eu) [O
 * [Name Checkup](https://namecheckup.com)
 * [Sherlock](https://github.com/sherlock-project/sherlock) 
 * [Snoop](https://github.com/snooppr/snoop/blob/master/README.en.md)
-* [User Search](http://www.usersearch.org)
+* [User Search](https://usersearch.com/)
 * [WhatsMyName](https://whatsmyname.app/)
 * [User Searcher](https://www.user-searcher.com) 
 * [Maigret](https://github.com/soxoj/maigret)
