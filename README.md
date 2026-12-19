@@ -720,6 +720,7 @@ Amazing-OSINT listesi kısmen [i-inteligence's](http://www.i-intelligence.eu) [O
 * [You Get Signal](http://www.yougetsignal.com)
 * [WiGLE](https://wigle.net/) - Wi-fi "wardriving" database. Contains a global map containing crowdsourced information on the location, name, and other properties of wi-fi networks. Software available to download to contribute data to the public infoset. / haritadan herhangi bir konumdaki wifi aglari ile ilgili bilgi edinme
 * [urlscan](https://urlscan.io/) -  is a free service to scan and analyse websites. / site analizi
+* [Scanify](https://scanify.to) - scans URLs, files and IP addresses for phishing and malware, free without an account. / link, dosya ve IP analizi
 
 ## [↑](#-Table-of-Contents) Keywords Discovery and Research
 
