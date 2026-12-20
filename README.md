@@ -1694,6 +1694,7 @@ Amazing-OSINT listesi kısmen [i-inteligence's](http://www.i-intelligence.eu) [O
 * [Free Online OCR](https://www.newocr.com)
 * [OCRmyPDF](https://github.com/jbarlow83/OCRmyPDF/)
 * [Online OCR](http://www.onlineocr.net)
+* [ArabPDF OCR](https://arabpdf.com/ocr-pdf) - Arabic OCR for scanned PDFs, running locally in the browser / taranmış PDF'ler için tarayıcıda çalışan Arapça OCR
 
 ## [↑](#-Table-of-Contents) Cloud Storage and File Sharing
 
