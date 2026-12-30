@@ -822,6 +822,7 @@ Amazing-OSINT listesi kısmen [i-inteligence's](http://www.i-intelligence.eu) [O
 * [Ghiro](http://www.getghiro.org)
 * [ImpulseAdventure](http://www.impulseadventure.com/photo/jpeg-snoop.html)
 * [Jeffreys Image Metadata Viewer](http://exif.regex.info/)
+* [MyOSINT EXIF Viewer](https://www.myosintapp.com/exif-viewer.html)
 * [JPEGsnoop](https://sourceforge.net/projects/jpegsnoop)
 * [Forensically](https://29a.ch/photo-forensics/)
 * [DiffChecker](https://www.diffchecker.com/image-diff/)
